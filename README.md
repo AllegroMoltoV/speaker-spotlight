@@ -1,5 +1,7 @@
 # 発話スポットライト / Speaker Spotlight
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/speaker-spotlight)
+
 OBS Studio のブラウザーソースに表示した Discord StreamKit Overlay の音声ウィジェットで、話している人を明るく、話していない人を暗く表示するプラグインです。Discord のアバターを、ご自分の立ち絵に置き換えられます。CSS を書かずに、ドックの設定だけで使えます。
 
 A plugin for OBS Studio that highlights the person speaking in the Discord StreamKit Overlay voice widget shown in a browser source, dims the others, and replaces the Discord avatar with your own character portrait, all from a dock and without writing CSS.
@@ -183,3 +185,15 @@ AllegroMoltoV - https://www.allegromoltov.jp
 ### v1.0.0
 
 - 最初の公開版です。
+
+## 配布ファイルの確認
+
+ダウンロードしたファイルのSHA-256を計算し、GitHub Releasesの同じ版、同じファイル名に表示される値と照合してください。値が一致したファイルだけを使います。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/speaker-spotlight).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
